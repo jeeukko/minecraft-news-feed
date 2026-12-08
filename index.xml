@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:26:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:43:46 +0000</lastBuildDate>
+    <item>
+      <title>Minecraft: Java Edition 26.4</title>
+      <link>https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4</link>
+      <description>Deep Freeze is out now, adding ice caves, frostbites, music, and blocks. Explore ice caves filled with decorative – and dangerous – blocks. Beware the frostbite that throws ice balls. Build with the new packed ice bricks, snow bricks and calcite block sets. The new music disc can be added to the new jukebox playlist. Play today on Minecraft: Java Edition.&#13;
+&#13;
+Happy mining!</description>
+      <guid isPermaLink="true">https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4</guid>
+      <pubDate>Tue, 08 Dec 2026 09:55:40 +0000</pubDate>
+    </item>
     <item>
       <title>Minecraft 26.4 Release Candidate 2</title>
       <link>https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2</link>
