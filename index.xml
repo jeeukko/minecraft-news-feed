@@ -8,7 +8,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:07:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:26:34 +0000</lastBuildDate>
+    <item>
+      <title>Minecraft 26.4 Release Candidate 2</title>
+      <link>https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2</link>
+      <description>Today we're shipping the second release candidate for 26.4, the Deep Freeze game drop! If no critical issues are found, this will be the version we ship for the full release on December 8.&#13;
+&#13;
+Happy mining!</description>
+      <guid isPermaLink="true">https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2</guid>
+      <pubDate>Mon, 07 Dec 2026 15:21:27 +0000</pubDate>
+    </item>
     <item>
       <title>Minecraft 26.4 Release Candidate 1</title>
       <link>https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1</link>
